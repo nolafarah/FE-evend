@@ -106,17 +106,17 @@ const Register = () => {
                   isInvalid={errors.password !== undefined}
                   errorMessage={errors.password?.message}
                   endContent={
-                    <Button
-                      className="focus:outline-none"
+                    <button
+                      className="focus:outline-none self-center"
                       type="button"
                       onClick={() => handleVisiblePassword("password")}
                     >
                       {visiblePassword.password ? (
                         <FaEye className="pointer-events-none text-xl text-default-400" />
                       ) : (
-                        <FaEyeSlash />
+                        <FaEyeSlash className="pointer-events-none text-xl text-default-400" />
                       )}
-                    </Button>
+                    </button>
                   }
                 />
               )}
@@ -136,8 +136,8 @@ const Register = () => {
                   isInvalid={errors.confirmPassword !== undefined}
                   errorMessage={errors.confirmPassword?.message}
                   endContent={
-                    <Button
-                      className="focus:outline-none"
+                    <button
+                      className="focus:outline-none self-center"
                       type="button"
                       onClick={() =>
                         handleVisiblePassword("confirmPassword")
@@ -146,9 +146,9 @@ const Register = () => {
                       {visiblePassword.confirmPassword ? (
                         <FaEye className="pointer-events-none text-xl text-default-400" />
                       ) : (
-                        <FaEyeSlash />
+                        <FaEyeSlash className="pointer-events-none text-xl text-default-400" />
                       )}
-                    </Button>
+                    </button>
                   }
                 />
               )}
