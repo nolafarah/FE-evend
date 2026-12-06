@@ -14,9 +14,8 @@ const RegisterSuccess = () => {
           height={180}
         />
         <Image
-          src="/images/illustration/success.svg"
+          src="/images/illustration/email-send.svg"
           alt="success"
-          className="w-2/3 lg:w-full"
           width={300}
           height={300}
         />
